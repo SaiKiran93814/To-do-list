@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f8f8f8;
+}
+
+h1 {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#add-item {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#add-item input, #add-item select, #add-item button {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #000;
+}
+
+#add-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#add-btn:hover {
+  background-color: #333;
+}
+
+ol {
+  list-style: decimal inside;
+  padding-left: 0;
+}
+
+li {
+  margin: 8px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background-color: black;
+}
+
+.completed {
+  text-decoration: line-through;
+  background-color: white;
+  color: gray;
+  border: 1px solid #ccc;
+}
+
+.task-details {
+  flex-grow: 1;
+  margin-left: 10px;
+}
+
+.task-buttons button {
+  margin-left: 5px;
+  cursor: pointer;
+  padding: 5px 8px;
+  background: white;
+  border: none;
+}
+
+.task-buttons button:hover {
+  background: #eee;
+}

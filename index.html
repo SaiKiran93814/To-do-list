@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List using Local Storage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>To-Do List</h1>
+
+  <!-- Add Item Section -->
+  <section id="add-item">
+    <input type="text" id="task-name" placeholder="Item Name" />
+    <input type="date" id="task-date" placeholder="Deadline" />
+    <select id="task-priority">
+      <option value="high">High</option>
+      <option value="medium">Medium</option>
+      <option value="low">Low</option>
+    </select>
+    <button id="add-btn">Add Item</button>
+  </section>
+
+  <!-- Task Sections -->
+  <section>
+    <h2>Today's TodoList</h2>
+    <ol id="today-tasks"></ol>
+  </section>
+
+  <section>
+    <h2>Future TodoList</h2>
+    <ol id="future-tasks"></ol>
+  </section>
+
+  <section>
+    <h2>Completed TodoList</h2>
+    <ol id="completed-tasks"></ol>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
